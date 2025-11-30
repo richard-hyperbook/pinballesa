@@ -1,0 +1,58 @@
+{
+  "uuid": "36ce8bb4788cd22f16237decb68ef109",
+  "path": "Offline/Pinball20",
+  "name": "Pinball20",
+  "content": "",
+  "created_at": "2024-05-01 11:25:04",
+  "updated_at": "2024-05-01 14:02:19",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "195d9b6abb4c9703885cf28b8854be42",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "589ffcd57772ad8588193e235daf088a",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "2e65f3c121c543d19c274af6325e54e5": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "ARDUINO MEGA 2560 R3 V1.0 COPY",
+          1,
+          "TWIX_MEGA_PCB____ARDUINO-MEGA2560-FOOTPRINT_",
+          "U1",
+          {
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Supplier Part": "",
+            "Supplier": "",
+            "link": "",
+            "Contributor": "m.giglio.tfi",
+            "spiceSymbolName": "ARDUINO MEGA 2560 R3 V1.0 COPY",
+            "puuid": "d33142f77f20425295572f88ae77e5fb",
+            "uuid": "2e65f3c121c543d19c274af6325e54e5"
+          }
+        ]
+      ],
+      "updateTime": 1714568539,
+      "createTime": 1714559110,
+      "histories": [],
+      "created_at": "2024-05-01 11:25:10",
+      "updated_at": "2024-05-01 14:02:19"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball20",
+  "foldername": "Pinball20",
+  "schfilename": "Pinball20.json",
+  "schfilemtime": 1714568542000
+}

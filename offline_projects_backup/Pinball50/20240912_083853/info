@@ -1,0 +1,234 @@
+{
+  "uuid": "8860979797c92d2239b04d368a82c463",
+  "path": "Offline/Pinball50",
+  "name": "Pinball50",
+  "content": "",
+  "created_at": "2024-09-11 11:06:43",
+  "updated_at": "2024-09-12 08:38:48",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "f8ee5350130762ec7f4a9dbf2c56a2f1",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "8cc32e12f8f238a2ae2dccc2e7fc161b",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "b3dbc7903a934fc5b944384fc78c6e70": 1,
+        "97d9d3ee30934f4f81d686ed3ab3dd62": 2,
+        "7e3a00254917426baae8e932388df2a9": 4,
+        "a28d099ba8674392bd7c606552dadbb7": 1,
+        "5993ccf37fbd439da0b497fc45807e40": 6,
+        "8a838e64b3ab4817aa5fcd6d485add45": 1,
+        "86bd66e9a50e4cc7807bc324fd86845b": 1,
+        "a1a68e8402b9461199345d2cae776c3f": 4
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "470uF",
+          6,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "3020-40-0100-00",
+          2,
+          "IDC-TH_40P-P2.54_C9138",
+          "CN1,CN4",
+          {
+            "Manufacturer Part": "3020-40-0100-00",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5183859"
+          }
+        ],
+        [
+          "Fuse Holder 38mm",
+          1,
+          "FUSE-TH_BD6.9-L33.5-P38.00-D0.8",
+          "F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          1,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED16",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "10K",
+          3,
+          "R_AXIAL-0.3",
+          "R1,R2,R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575 I2C Module",
+          4,
+          "PCF8575 MODULE",
+          "U1,U3,U4,U5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "FCZ254",
+          1,
+          "CONN-TH_8P_FCZ254",
+          "U6",
+          {
+            "Manufacturer Part": "FCZ254",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900000071"
+          }
+        ]
+      ],
+      "updateTime": 1726126728,
+      "createTime": 1726049205,
+      "histories": [],
+      "created_at": "2024-09-11 11:06:45",
+      "updated_at": "2024-09-12 08:38:48"
+    },
+    {
+      "uuid": "cbb5b562a67bd5bac7f0f01951edae71",
+      "puuid": "8860979797c92d2239b04d368a82c463",
+      "title": "PCB_Pinball50_3",
+      "filename": "PCB_Pinball50_3.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "4cf11c2275c046458b098660da972301": 1,
+        "8539541cfef64454addecf58c3d352eb": 1,
+        "c238232607e44b62b48b9b4b8da581e1": 2,
+        "71bd0381104948409e25172cb3b024ed": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "3020-40-0100-00",
+          1,
+          "IDC-TH_40P-P2.54_C9138",
+          "CN4",
+          {
+            "Manufacturer Part": "3020-40-0100-00",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5183859"
+          }
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575 I2C Module",
+          2,
+          "PCF8575 MODULE",
+          "U1,U3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4 Channels IIC I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter for Arduino",
+          1,
+          "4 CHANNELS IIC I2C LOGIC LEVEL CONVERTER BI-DIRECTIONAL MODULE 3.3V TO 5V SHIFTER FOR ARDUINO",
+          "U2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": "AliExpress"
+          }
+        ]
+      ],
+      "updateTime": 1726054015,
+      "createTime": 1726054015,
+      "histories": [],
+      "created_at": "2024-09-11 12:26:55",
+      "updated_at": "2024-09-11 12:26:55"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball50",
+  "foldername": "Pinball50",
+  "schfilename": "Pinball50.json",
+  "schfilemtime": 1726126734000
+}

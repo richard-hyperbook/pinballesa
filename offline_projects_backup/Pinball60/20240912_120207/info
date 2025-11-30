@@ -1,0 +1,634 @@
+{
+  "uuid": "fecd717bffae1a83cab67b73587559fa",
+  "path": "Offline/Pinball60",
+  "name": "Pinball60",
+  "content": "",
+  "created_at": "2024-09-12 11:05:15",
+  "updated_at": "2024-09-12 12:02:06",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "bcba72c3be9a9acbb32cab1bd2935c35",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "b3dbc7903a934fc5b944384fc78c6e70": 1,
+        "97d9d3ee30934f4f81d686ed3ab3dd62": 2,
+        "7e3a00254917426baae8e932388df2a9": 4,
+        "a28d099ba8674392bd7c606552dadbb7": 1,
+        "5993ccf37fbd439da0b497fc45807e40": 6,
+        "8a838e64b3ab4817aa5fcd6d485add45": 1,
+        "86bd66e9a50e4cc7807bc324fd86845b": 1,
+        "a1a68e8402b9461199345d2cae776c3f": 4,
+        "bc809f572f5c4c61ae723be13d60a300": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "470uF",
+          6,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "3020-40-0100-00",
+          2,
+          "IDC-TH_40P-P2.54_C9138",
+          "CN1,CN4",
+          {
+            "Manufacturer Part": "3020-40-0100-00",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5183859"
+          }
+        ],
+        [
+          "Fuse Holder 38mm",
+          1,
+          "FUSE-TH_BD6.9-L33.5-P38.00-D0.8",
+          "F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          1,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED16",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "10K",
+          3,
+          "R_AXIAL-0.3",
+          "R1,R2,R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575 I2C Module",
+          4,
+          "PCF8575 MODULE",
+          "U1,U3,U4,U5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4 Channels IIC I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter for Arduino",
+          2,
+          "4 CHANNELS IIC I2C LOGIC LEVEL CONVERTER BI-DIRECTIONAL MODULE 3.3V TO 5V SHIFTER FOR ARDUINO",
+          "U2,U7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": "AliExpress"
+          }
+        ],
+        [
+          "FCZ254",
+          1,
+          "CONN-TH_8P_FCZ254",
+          "U6",
+          {
+            "Manufacturer Part": "FCZ254",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900000071"
+          }
+        ]
+      ],
+      "updateTime": 1726138555,
+      "createTime": 1726135521,
+      "histories": [],
+      "created_at": "2024-09-12 11:05:21",
+      "updated_at": "2024-09-12 11:55:55"
+    },
+    {
+      "uuid": "79a89838c6acbb45e879a734c2bb05c4",
+      "puuid": "fecd717bffae1a83cab67b73587559fa",
+      "title": "PCB_Pinball60",
+      "filename": "PCB_Pinball60.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "10740f144756421793e1ecc7520b3129": 6,
+        "4cf11c2275c046458b098660da972301": 2,
+        "a417a6f613af4155b70f8a6e50603e31": 1,
+        "8539541cfef64454addecf58c3d352eb": 1,
+        "06b5cd08f3384a54acbf965c7106184b": 1,
+        "3eb1249f3ebb4284ae221b0379016582": 4,
+        "c238232607e44b62b48b9b4b8da581e1": 4,
+        "71bd0381104948409e25172cb3b024ed": 2,
+        "36c1138d164a47e190d0f4b27ca8c2ee": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "470uF",
+          6,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "3020-40-0100-00",
+          2,
+          "IDC-TH_40P-P2.54_C9138",
+          "CN1,CN4",
+          {
+            "Manufacturer Part": "3020-40-0100-00",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5183859"
+          }
+        ],
+        [
+          "Fuse Holder 38mm",
+          1,
+          "FUSE-TH_BD6.9-L33.5-P38.00-D0.8",
+          "F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          1,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED16",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "10K",
+          3,
+          "R_AXIAL-0.3",
+          "R1,R2,R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575 I2C Module",
+          4,
+          "PCF8575 MODULE",
+          "U1,U3,U4,U5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4 Channels IIC I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter for Arduino",
+          2,
+          "4 CHANNELS IIC I2C LOGIC LEVEL CONVERTER BI-DIRECTIONAL MODULE 3.3V TO 5V SHIFTER FOR ARDUINO",
+          "U2,U7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": "AliExpress"
+          }
+        ],
+        [
+          "FCZ254",
+          1,
+          "CONN-TH_8P_FCZ254",
+          "U6",
+          {
+            "Manufacturer Part": "FCZ254",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900000071"
+          }
+        ]
+      ],
+      "updateTime": 1726135896,
+      "createTime": 1726135896,
+      "histories": [],
+      "created_at": "2024-09-12 11:11:36",
+      "updated_at": "2024-09-12 11:11:36"
+    },
+    {
+      "uuid": "6975f60065a729c8371d52a4fd717aa5",
+      "puuid": "fecd717bffae1a83cab67b73587559fa",
+      "title": "PCB_Pinball60_3",
+      "filename": "PCB_Pinball60_3.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "10740f144756421793e1ecc7520b3129": 6,
+        "4cf11c2275c046458b098660da972301": 2,
+        "a417a6f613af4155b70f8a6e50603e31": 1,
+        "8539541cfef64454addecf58c3d352eb": 1,
+        "06b5cd08f3384a54acbf965c7106184b": 1,
+        "3eb1249f3ebb4284ae221b0379016582": 4,
+        "c238232607e44b62b48b9b4b8da581e1": 4,
+        "71bd0381104948409e25172cb3b024ed": 2,
+        "36c1138d164a47e190d0f4b27ca8c2ee": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "470uF",
+          6,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "3020-40-0100-00",
+          2,
+          "IDC-TH_40P-P2.54_C9138",
+          "CN1,CN4",
+          {
+            "Manufacturer Part": "3020-40-0100-00",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5183859"
+          }
+        ],
+        [
+          "Fuse Holder 38mm",
+          1,
+          "FUSE-TH_BD6.9-L33.5-P38.00-D0.8",
+          "F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          1,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED16",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "10K",
+          3,
+          "R_AXIAL-0.3",
+          "R1,R2,R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575 I2C Module",
+          4,
+          "PCF8575 MODULE",
+          "U1,U3,U4,U5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4 Channels IIC I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter for Arduino",
+          2,
+          "4 CHANNELS IIC I2C LOGIC LEVEL CONVERTER BI-DIRECTIONAL MODULE 3.3V TO 5V SHIFTER FOR ARDUINO",
+          "U2,U7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": "AliExpress"
+          }
+        ],
+        [
+          "FCZ254",
+          1,
+          "CONN-TH_8P_FCZ254",
+          "U6",
+          {
+            "Manufacturer Part": "FCZ254",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900000071"
+          }
+        ]
+      ],
+      "updateTime": 1726138279,
+      "createTime": 1726138046,
+      "histories": [],
+      "created_at": "2024-09-12 11:47:26",
+      "updated_at": "2024-09-12 11:51:19"
+    },
+    {
+      "uuid": "78493abb8b4010311e08f16be13bd6c2",
+      "puuid": "fecd717bffae1a83cab67b73587559fa",
+      "title": "PCB_Pinball60_4",
+      "filename": "PCB_Pinball60_4.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "10740f144756421793e1ecc7520b3129": 6,
+        "4cf11c2275c046458b098660da972301": 2,
+        "a417a6f613af4155b70f8a6e50603e31": 1,
+        "8539541cfef64454addecf58c3d352eb": 1,
+        "06b5cd08f3384a54acbf965c7106184b": 1,
+        "3eb1249f3ebb4284ae221b0379016582": 4,
+        "c238232607e44b62b48b9b4b8da581e1": 4,
+        "71bd0381104948409e25172cb3b024ed": 2,
+        "36c1138d164a47e190d0f4b27ca8c2ee": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "470uF",
+          6,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "3020-40-0100-00",
+          2,
+          "IDC-TH_40P-P2.54_C9138",
+          "CN1,CN4",
+          {
+            "Manufacturer Part": "3020-40-0100-00",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5183859"
+          }
+        ],
+        [
+          "Fuse Holder 38mm",
+          1,
+          "FUSE-TH_BD6.9-L33.5-P38.00-D0.8",
+          "F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          1,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED16",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "10K",
+          3,
+          "R_AXIAL-0.3",
+          "R1,R2,R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575 I2C Module",
+          4,
+          "PCF8575 MODULE",
+          "U1,U3,U4,U5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4 Channels IIC I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter for Arduino",
+          2,
+          "4 CHANNELS IIC I2C LOGIC LEVEL CONVERTER BI-DIRECTIONAL MODULE 3.3V TO 5V SHIFTER FOR ARDUINO",
+          "U2,U7",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": "AliExpress"
+          }
+        ],
+        [
+          "FCZ254",
+          1,
+          "CONN-TH_8P_FCZ254",
+          "U6",
+          {
+            "Manufacturer Part": "FCZ254",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900000071"
+          }
+        ]
+      ],
+      "updateTime": 1726138926,
+      "createTime": 1726138916,
+      "histories": [],
+      "created_at": "2024-09-12 12:01:56",
+      "updated_at": "2024-09-12 12:02:06"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball60",
+  "foldername": "Pinball60",
+  "schfilename": "Pinball60.json",
+  "schfilemtime": 1726138558000
+}

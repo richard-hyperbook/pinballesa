@@ -1,0 +1,146 @@
+{
+  "uuid": "a5f933ab2b2ca42c2647e45177728163",
+  "path": "Offline/pinballSolenoidDrivers",
+  "name": "pinballSolenoidDrivers",
+  "content": "",
+  "created_at": "2024-03-29 09:29:11",
+  "updated_at": "2024-03-30 07:38:46",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "d165a5c24d7556180d584c8855707341",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "fb4a4e69d2964794957d89b6384edac1": 9,
+        "404aa9221ff94de597b8734806e7c74f": 29,
+        "a7a0e276dadd4f8097422d2afc2e1b9c": 9,
+        "bb1f43b9d878abbbe5048977552a9a1f": 9,
+        "5d56951fd43d4b5083b0f3cd9bfd5587": 9
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "1u",
+          9,
+          "CASE-A_3216",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C9",
+          {
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "C_Tan_SMD_A_US",
+            "Manufacturer Part": "",
+            "puuid": "ce25118ef0b041b8a773e71ca28ae65d",
+            "uuid": "a7a0e276dadd4f8097422d2afc2e1b9c"
+          }
+        ],
+        [
+          "1N4148-TP",
+          9,
+          "DO-35",
+          "D1,D2,D3,D4,D5,D6,D7,D8,D9",
+          {
+            "Supplier": "LCSC",
+            "Manufacturer": "null",
+            "Manufacturer Part": "1N4148-TP",
+            "Supplier Part": "C85687",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "1N4148-TP",
+            "puuid": "a4f5493b4dc9400b8fb1cddc272e4d59",
+            "uuid": "bb1f43b9d878abbbe5048977552a9a1f"
+          }
+        ],
+        [
+          "HDR-M-2.54_1x1",
+          29,
+          "HDR-M-2.54_1X1",
+          "J1,J2,J3,J4,J5,J6,J7,J8,J9,J10,J11,J12,J13,J14,J15,J16,J17,J18,J19,J20,J21,J22,J23,J24,J25,J26,J27,J28,J29",
+          {
+            "Supplier Part": "C81276",
+            "Supplier": "LCSC",
+            "Manufacturer Part": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "HDR-M-2.54_1x1",
+            "puuid": "19c77e72422b43b59c26b9fa67af5de4",
+            "uuid": "404aa9221ff94de597b8734806e7c74f"
+          }
+        ],
+        [
+          "1k",
+          9,
+          "R_AXIAL-0.3",
+          "R1,R2,R3,R4,R5,R6,R7,R8,R9",
+          {
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "R_AXIAL-0.3_EU",
+            "Manufacturer Part": "",
+            "puuid": "3eb1249f3ebb4284ae221b0379016582",
+            "uuid": "5d56951fd43d4b5083b0f3cd9bfd5587"
+          }
+        ],
+        [
+          "IRL540",
+          9,
+          "TO-220AB-3_L10.4-W4.6-P2.54-L",
+          "U1,U2,U3,U4,U5,U6,U7,U8,U9",
+          {
+            "Contributor": "lcsc",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5240567",
+            "Manufacturer": "VBsemi(微碧)",
+            "Manufacturer Part": "IRL540NPBF-VB",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "IRL540NPBF-VB",
+            "puuid": "71aebd58c7824830842a92f8ee64b06a",
+            "uuid": "fb4a4e69d2964794957d89b6384edac1"
+          }
+        ]
+      ],
+      "updateTime": 1711779551,
+      "createTime": 1711704552,
+      "histories": [],
+      "created_at": "2024-03-29 09:29:12",
+      "updated_at": "2024-03-30 06:19:11"
+    },
+    {
+      "uuid": "613b42d05aafdca8829afd9db3d65c24",
+      "puuid": "a5f933ab2b2ca42c2647e45177728163",
+      "title": "PCB_pinballSolenoidDrivers_2",
+      "filename": "PCB_pinballSolenoidDrivers_2.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "ce25118ef0b041b8a773e71ca28ae65d": 9,
+        "a4f5493b4dc9400b8fb1cddc272e4d59": 9,
+        "19c77e72422b43b59c26b9fa67af5de4": 29,
+        "3eb1249f3ebb4284ae221b0379016582": 9,
+        "71aebd58c7824830842a92f8ee64b06a": 9
+      },
+      "BOM": [],
+      "updateTime": 1711784326,
+      "createTime": 1711783951,
+      "histories": [],
+      "created_at": "2024-03-30 07:32:31",
+      "updated_at": "2024-03-30 07:38:46"
+    }
+  ],
+  "sort": [],
+  "title": "pinballSolenoidDrivers",
+  "foldername": "pinballSolenoidDrivers",
+  "schfilename": "pinballSolenoidDrivers.json",
+  "schfilemtime": 1711779552000
+}

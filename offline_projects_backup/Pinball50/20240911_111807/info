@@ -1,0 +1,66 @@
+{
+  "uuid": "8860979797c92d2239b04d368a82c463",
+  "path": "Offline/Pinball50",
+  "name": "Pinball50",
+  "content": "",
+  "created_at": "2024-09-11 11:06:43",
+  "updated_at": "2024-09-11 11:18:01",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "f8ee5350130762ec7f4a9dbf2c56a2f1",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "51e6515a426621996428a2ea15892367",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "b3dbc7903a934fc5b944384fc78c6e70": 1,
+        "f9a2d302884d4acc9fc828e4f1763495": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575CPWRG4",
+          1,
+          "TSSOP-24",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1726049881,
+      "createTime": 1726049205,
+      "histories": [],
+      "created_at": "2024-09-11 11:06:45",
+      "updated_at": "2024-09-11 11:18:01"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball50",
+  "foldername": "Pinball50",
+  "schfilename": "Pinball50.json",
+  "schfilemtime": 1726049888000
+}

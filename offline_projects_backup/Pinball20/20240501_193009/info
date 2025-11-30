@@ -1,0 +1,138 @@
+{
+  "uuid": "36ce8bb4788cd22f16237decb68ef109",
+  "path": "Offline/Pinball20",
+  "name": "Pinball20",
+  "content": "",
+  "created_at": "2024-05-01 11:25:04",
+  "updated_at": "2024-05-01 19:30:08",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "195d9b6abb4c9703885cf28b8854be42",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "fb1cd01c3d9fba2f8ebbd7bfe75338a4",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "0be0144fa41149c8a83154cf200fb3d1": 2,
+        "5868f5dfe0f642a197193bb92053f4e7": 1,
+        "7566e7942e754b10b6cb65e90ec0ae1d": 10,
+        "a1a68e8402b9461199345d2cae776c3f": 20,
+        "83f32a522ad04fd88fc2de6627ef7313": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "DFPLAYER MINI",
+          1,
+          "DFPLAYER",
+          "AM1",
+          {
+            "description": "",
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "Dikij",
+            "spiceSymbolName": "DFPLAYER MINI",
+            "Manufacturer Part": "",
+            "puuid": "55c20c9a07c945aa87f85edfa956ec8b",
+            "uuid": "5868f5dfe0f642a197193bb92053f4e7"
+          }
+        ],
+        [
+          "26481245",
+          2,
+          "CONN-TH_24P-P3.96_26481245",
+          "CN1,CN2",
+          {
+            "Contributor": "LCSC",
+            "Supplier": "LCSC",
+            "Supplier Part": "C587089",
+            "Manufacturer": "MOLEX",
+            "Manufacturer Part": "26481245",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "26481245",
+            "puuid": "557c810ae62747dbbd820dbc8a36872e",
+            "uuid": "0be0144fa41149c8a83154cf200fb3d1"
+          }
+        ],
+        [
+          "5x20mm Fuse",
+          1,
+          "20X5MM FUSE HOLDER LITTLEFUSE 100",
+          "F1",
+          {
+            "Contributor": "bamadison",
+            "timeStamp": "1467588251",
+            "spiceSymbolName": "5x20mm Fuse",
+            "Manufacturer Part": "",
+            "puuid": "",
+            "uuid": "83f32a522ad04fd88fc2de6627ef7313"
+          }
+        ],
+        [
+          "1k",
+          10,
+          "R_AXIAL-0.3",
+          "R1,R2,R3,R4,R5,R6,R7,R8,R9,R10",
+          {
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "R_AXIAL-0.3_US",
+            "Manufacturer Part": "",
+            "puuid": "3eb1249f3ebb4284ae221b0379016582",
+            "uuid": "a1a68e8402b9461199345d2cae776c3f"
+          }
+        ],
+        [
+          "22k",
+          10,
+          "R_AXIAL-0.3",
+          "R11,R12,R13,R14,R15,R16,R17,R18,R19,R20",
+          {
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "R_AXIAL-0.3_US",
+            "Manufacturer Part": "",
+            "Package Display": "No",
+            "Manufacturer": "",
+            "puuid": "3eb1249f3ebb4284ae221b0379016582",
+            "uuid": "a1a68e8402b9461199345d2cae776c3f"
+          }
+        ],
+        [
+          "IRL540N",
+          10,
+          "IRL540N_TO220",
+          "VT1,VT2,VT3,VT4,VT5,VT6,VT7,VT8,VT9,VT10",
+          {
+            "Manufacturer Part": "IRL540N",
+            "Contributor": "karli",
+            "Supplier": "",
+            "spiceSymbolName": "IRL540N",
+            "puuid": "92c7acfaf1424d54a002a70593a66a44",
+            "uuid": "7566e7942e754b10b6cb65e90ec0ae1d"
+          }
+        ]
+      ],
+      "updateTime": 1714588208,
+      "createTime": 1714559110,
+      "histories": [],
+      "created_at": "2024-05-01 11:25:10",
+      "updated_at": "2024-05-01 19:30:08"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball20",
+  "foldername": "Pinball20",
+  "schfilename": "Pinball20.json",
+  "schfilemtime": 1714588210000
+}

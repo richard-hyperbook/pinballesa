@@ -1,0 +1,92 @@
+{
+  "uuid": "8860979797c92d2239b04d368a82c463",
+  "path": "Offline/Pinball50",
+  "name": "Pinball50",
+  "content": "",
+  "created_at": "2024-09-11 11:06:43",
+  "updated_at": "2024-09-11 12:24:27",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "f8ee5350130762ec7f4a9dbf2c56a2f1",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "1fdfee68ae9936d7fdb358da1717996e",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "b3dbc7903a934fc5b944384fc78c6e70": 1,
+        "97d9d3ee30934f4f81d686ed3ab3dd62": 1,
+        "bc809f572f5c4c61ae723be13d60a300": 1,
+        "7e3a00254917426baae8e932388df2a9": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "3020-40-0100-00",
+          1,
+          "IDC-TH_40P-P2.54_C9138",
+          "CN4",
+          {
+            "Manufacturer Part": "3020-40-0100-00",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5183859"
+          }
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575 I2C Module",
+          2,
+          "PCF8575 MODULE",
+          "U1,U3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "4 Channels IIC I2C Logic Level Converter Bi-Directional Module 3.3V to 5V Shifter for Arduino",
+          1,
+          "4 CHANNELS IIC I2C LOGIC LEVEL CONVERTER BI-DIRECTIONAL MODULE 3.3V TO 5V SHIFTER FOR ARDUINO",
+          "U2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": "AliExpress"
+          }
+        ]
+      ],
+      "updateTime": 1726053867,
+      "createTime": 1726049205,
+      "histories": [],
+      "created_at": "2024-09-11 11:06:45",
+      "updated_at": "2024-09-11 12:24:27"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball50",
+  "foldername": "Pinball50",
+  "schfilename": "Pinball50.json",
+  "schfilemtime": 1726053874000
+}

@@ -1,0 +1,1751 @@
+{
+  "uuid": "6d900414d38af7af2e5b57100d0c89f0",
+  "path": "Offline/Pinball30",
+  "name": "Pinball30",
+  "content": "",
+  "created_at": "2024-07-09 14:12:38",
+  "updated_at": "2024-07-11 02:49:38",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "83c965eb6496acdbd3885fbd5bcb38e5",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "7566e7942e754b10b6cb65e90ec0ae1d": 14,
+        "da85efb77378462aaaa3d5ff7db1c1dd": 14,
+        "6f7a71a896ed4c86b0fd2bb1c36fde65": 56,
+        "a28d099ba8674392bd7c606552dadbb7": 14,
+        "5993ccf37fbd439da0b497fc45807e40": 14
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "2",
+          14,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-RD",
+          "1,2,5,6,9,10,13,14,17,18,21,22,25,26",
+          {
+            "Manufacturer Part": "1N4007",
+            "Manufacturer": "SEMTECH",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106903"
+          }
+        ],
+        [
+          "1",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "3,4,7,8,11,12,15,16,19,20,23,24,27,28",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "DFPLAYER MINI",
+          1,
+          "DFPLAYER",
+          "AM1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "470uF",
+          20,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "26481245",
+          2,
+          "CONN-TH_24P-P3.96_26481245",
+          "CN1,CN2",
+          {
+            "Manufacturer Part": "26481245",
+            "Manufacturer": "MOLEX",
+            "Supplier": "LCSC",
+            "Supplier Part": "C587089"
+          }
+        ],
+        [
+          "Fuse Holder 38mm",
+          2,
+          "FUSE-TH_BD6.9-L33.5-P38.00-D0.8",
+          "F1,F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "EXTRA1",
+          1,
+          "HDR-F-2.54_1X4",
+          "H1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "1602A",
+          1,
+          "HDR-F-2.54_1X4",
+          "H2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "T-DISPLAY",
+          1,
+          "HDR-F-2.54_1X4",
+          "H3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "RESET",
+          1,
+          "KEY-TH_4P-L6.0-W6.0-P4.50-LS7.5",
+          "KEY1",
+          {
+            "Manufacturer Part": "K2-1107ST-A4SW-06",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C118141"
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          16,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12,LED13,LED14,LED15,LED16",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "HDR-IDC-2.54-2X5P",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P1",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 52-A7",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P2",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS A8-A15",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P3",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 22-31",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P4",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 42-51",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P5",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 32-41",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P6",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "1k",
+          1,
+          "R_AXIAL-0.3",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1K",
+          1,
+          "R_AXIAL-0.3",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10R",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U1,U2,U7,U8,U13,U14,U19,U20,U25,U27,U31,U33,U37,U38",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "1.5K",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U3,U4,U9,U10,U15,U16,U21,U22,U26,U28,U32,U34,U39,U40",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "22K",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U5,U6,U11,U12,U17,U18,U23,U24,U29,U30,U35,U36,U41,U42",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "ARDUINO MEGA 2560 R3 WITH 3D MODEL",
+          1,
+          "TWIX_MEGA_PCB____ARDUINO-MEGA2560-FOOTPRINT_",
+          "U43",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "Ricardo",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "IRL540N",
+          14,
+          "IRL540N_TO220",
+          "VT1,VT2,VT3,VT4,VT5,VT6,VT7,VT8,VT9,VT10,VT11,VT12,VT13,VT14",
+          {
+            "Manufacturer Part": "IRL540N",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1720683784,
+      "createTime": 1720552359,
+      "histories": [],
+      "created_at": "2024-07-09 14:12:39",
+      "updated_at": "2024-07-11 02:43:04"
+    },
+    {
+      "uuid": "bde109cf6358d8f84115bbbe22ec81ff",
+      "title": "Sheet_2",
+      "description": "",
+      "docType": "1",
+      "master": "61aac840cefb232c84b3a3b813e7f62f",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "0be0144fa41149c8a83154cf200fb3d1": 2,
+        "5868f5dfe0f642a197193bb92053f4e7": 1,
+        "b8aec8b970ce4f0a9bbd5a2447fae6c6": 1,
+        "8a838e64b3ab4817aa5fcd6d485add45": 2,
+        "427648b0c70c367fdee72686faf1550d": 6,
+        "a1a68e8402b9461199345d2cae776c3f": 3,
+        "eaa76950fd7343a1953943ee7b9978d3": 3,
+        "5c1036b53a4146e4841df4ed0a9de8f0": 1,
+        "5993ccf37fbd439da0b497fc45807e40": 6,
+        "a28d099ba8674392bd7c606552dadbb7": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "2",
+          14,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-RD",
+          "1,2,5,6,9,10,13,14,17,18,21,22,25,26",
+          {
+            "Manufacturer Part": "1N4007",
+            "Manufacturer": "SEMTECH",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106903"
+          }
+        ],
+        [
+          "1",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "3,4,7,8,11,12,15,16,19,20,23,24,27,28",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "DFPLAYER MINI",
+          1,
+          "DFPLAYER",
+          "AM1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "470uF",
+          20,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "26481245",
+          2,
+          "CONN-TH_24P-P3.96_26481245",
+          "CN1,CN2",
+          {
+            "Manufacturer Part": "26481245",
+            "Manufacturer": "MOLEX",
+            "Supplier": "LCSC",
+            "Supplier Part": "C587089"
+          }
+        ],
+        [
+          "Fuse Holder 38mm",
+          2,
+          "FUSE-TH_BD6.9-L33.5-P38.00-D0.8",
+          "F1,F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "EXTRA1",
+          1,
+          "HDR-F-2.54_1X4",
+          "H1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "1602A",
+          1,
+          "HDR-F-2.54_1X4",
+          "H2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "T-DISPLAY",
+          1,
+          "HDR-F-2.54_1X4",
+          "H3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "RESET",
+          1,
+          "KEY-TH_4P-L6.0-W6.0-P4.50-LS7.5",
+          "KEY1",
+          {
+            "Manufacturer Part": "K2-1107ST-A4SW-06",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C118141"
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          16,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12,LED13,LED14,LED15,LED16",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "HDR-IDC-2.54-2X5P",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P1",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 52-A7",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P2",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS A8-A15",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P3",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 22-31",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P4",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 42-51",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P5",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 32-41",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P6",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "1k",
+          1,
+          "R_AXIAL-0.3",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1K",
+          1,
+          "R_AXIAL-0.3",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10R",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U1,U2,U7,U8,U13,U14,U19,U20,U25,U27,U31,U33,U37,U38",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "1.5K",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U3,U4,U9,U10,U15,U16,U21,U22,U26,U28,U32,U34,U39,U40",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "22K",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U5,U6,U11,U12,U17,U18,U23,U24,U29,U30,U35,U36,U41,U42",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "ARDUINO MEGA 2560 R3 WITH 3D MODEL",
+          1,
+          "TWIX_MEGA_PCB____ARDUINO-MEGA2560-FOOTPRINT_",
+          "U43",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "Ricardo",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "IRL540N",
+          14,
+          "IRL540N_TO220",
+          "VT1,VT2,VT3,VT4,VT5,VT6,VT7,VT8,VT9,VT10,VT11,VT12,VT13,VT14",
+          {
+            "Manufacturer Part": "IRL540N",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1720684178,
+      "createTime": 1720552446,
+      "histories": [],
+      "created_at": "2024-07-09 14:14:06",
+      "updated_at": "2024-07-11 02:49:38"
+    },
+    {
+      "uuid": "d28679a1253445741798af4004c590c0",
+      "puuid": "6d900414d38af7af2e5b57100d0c89f0",
+      "title": "PCB_Pinball30_2",
+      "filename": "PCB_Pinball30_2.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "55c20c9a07c945aa87f85edfa956ec8b": 1,
+        "10740f144756421793e1ecc7520b3129": 6,
+        "f5863a700de64e63b004fd1e94e0e436": 1,
+        "557c810ae62747dbbd820dbc8a36872e": 2,
+        "c2803222ad4b48fb94db0de548a6280a": 1,
+        "52ebd3c4c2884eb490c3255e121e0adb": 2,
+        "21473b495b6340c992965357d5701779": 3,
+        "daacbe2eec304950b61eef2efe596556": 1,
+        "1efb3a885b5b4aecb6d41221a8f4d86b": 2,
+        "06b5cd08f3384a54acbf965c7106184b": 1,
+        "7a408c55b5434d9cb56749fdd2cd40fb": 5,
+        "3eb1249f3ebb4284ae221b0379016582": 5,
+        "82134c34f1d14b93864a9ec3ec356a7c": 1,
+        "97467e7cb6374f7e9dd7fc644a47cfb1": 4,
+        "92c7acfaf1424d54a002a70593a66a44": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "DFPLAYER MINI",
+          1,
+          "DFPLAYER",
+          "AM1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "470uF",
+          6,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C1,C2,C3,C4,C5,C12",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "1000uF",
+          1,
+          "CAP-TH_BD30.0-P10.00-D2.3-FD",
+          "C6",
+          {
+            "Manufacturer Part": "ERWE451LGC472MED0M",
+            "Manufacturer": "NCC(日本贵弥功)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C133435"
+          }
+        ],
+        [
+          "26481245",
+          2,
+          "CONN-TH_24P-P3.96_26481245",
+          "CN1,CN2",
+          {
+            "Manufacturer Part": "26481245",
+            "Manufacturer": "MOLEX",
+            "Supplier": "LCSC",
+            "Supplier Part": "C587089"
+          }
+        ],
+        [
+          "1N4007",
+          1,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-RD",
+          "D11",
+          {
+            "Manufacturer Part": "1N4007",
+            "Manufacturer": "SEMTECH",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106903"
+          }
+        ],
+        [
+          "Fuse Holder 5x20mm",
+          2,
+          "FUSE HOLDER 5X20MM",
+          "F1,F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "T-DISPLAY",
+          1,
+          "HDR-F-2.54_1X4",
+          "H1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "1602A",
+          1,
+          "HDR-F-2.54_1X4",
+          "H2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "EXTRA1",
+          1,
+          "HDR-F-2.54_1X4",
+          "H3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "RESET",
+          1,
+          "KEY-SMD_2P-L6.2-W3.6-LS8.0",
+          "KEY1",
+          {
+            "Manufacturer Part": "K2-1107ST-A4SW-06",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C118141"
+          }
+        ],
+        [
+          "LED-0603_R",
+          2,
+          "LED0603_RED",
+          "LED1,LED2",
+          {
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72044"
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          1,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED3",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "PINS 22-31",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P1",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 32-41",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P2",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 42-51",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P3",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 52-A7",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P4",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "HDR-IDC-2.54-2X5P",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P5",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R21",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1K",
+          1,
+          "R_AXIAL-0.3",
+          "R22",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10k",
+          1,
+          "R_AXIAL-0.3",
+          "R23",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1k",
+          2,
+          "R_AXIAL-0.3",
+          "R24,R25",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "ARDUINO MEGA 2560 R3 WITH 3D MODEL",
+          1,
+          "TWIX_MEGA_PCB____ARDUINO-MEGA2560-FOOTPRINT_",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "Ricardo",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10R",
+          1,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U2",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "1.5K",
+          1,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U3",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "22K",
+          1,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U4",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "1K",
+          1,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U5",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "IRL540N",
+          1,
+          "IRL540N_TO220",
+          "VT11",
+          {
+            "Manufacturer Part": "IRL540N",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1720555836,
+      "createTime": 1720555836,
+      "histories": [],
+      "created_at": "2024-07-09 15:10:36",
+      "updated_at": "2024-07-09 15:10:36"
+    },
+    {
+      "uuid": "471a259abe8b7d80440d8c6be6c4da06",
+      "puuid": "6d900414d38af7af2e5b57100d0c89f0",
+      "title": "PCB_Pinball30_7",
+      "filename": "PCB_Pinball30_7.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "c2803222ad4b48fb94db0de548a6280a": 14,
+        "97467e7cb6374f7e9dd7fc644a47cfb1": 56,
+        "55c20c9a07c945aa87f85edfa956ec8b": 1,
+        "10740f144756421793e1ecc7520b3129": 20,
+        "557c810ae62747dbbd820dbc8a36872e": 2,
+        "52ebd3c4c2884eb490c3255e121e0adb": 2,
+        "21473b495b6340c992965357d5701779": 3,
+        "daacbe2eec304950b61eef2efe596556": 1,
+        "06b5cd08f3384a54acbf965c7106184b": 14,
+        "1efb3a885b5b4aecb6d41221a8f4d86b": 2,
+        "7a408c55b5434d9cb56749fdd2cd40fb": 6,
+        "3eb1249f3ebb4284ae221b0379016582": 3,
+        "82134c34f1d14b93864a9ec3ec356a7c": 1,
+        "92c7acfaf1424d54a002a70593a66a44": 14
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "2",
+          14,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-RD",
+          "1,2,5,6,9,10,13,14,17,18,21,22,25,26",
+          {
+            "Manufacturer Part": "1N4007",
+            "Manufacturer": "SEMTECH",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106903"
+          }
+        ],
+        [
+          "1",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "3,4,7,8,11,12,15,16,19,20,23,24,27,28",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "10R",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U1,U2,U7,U8,U13,U14,U19,U20,U25,U27,U31,U33,U37,U38",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "1.5K",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U3,U4,U9,U10,U15,U16,U21,U22,U26,U28,U32,U34,U39,U40",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "22K",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U5,U6,U11,U12,U17,U18,U23,U24,U29,U30,U35,U36,U41,U42",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "DFPLAYER MINI",
+          1,
+          "DFPLAYER",
+          "AM1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "470uF",
+          20,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "26481245",
+          2,
+          "CONN-TH_24P-P3.96_26481245",
+          "CN1,CN2",
+          {
+            "Manufacturer Part": "26481245",
+            "Manufacturer": "MOLEX",
+            "Supplier": "LCSC",
+            "Supplier Part": "C587089"
+          }
+        ],
+        [
+          "Fuse Holder 5x20mm",
+          2,
+          "FUSE HOLDER 5X20MM",
+          "F1,F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "EXTRA1",
+          1,
+          "HDR-F-2.54_1X4",
+          "H1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "1602A",
+          1,
+          "HDR-F-2.54_1X4",
+          "H2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "T-DISPLAY",
+          1,
+          "HDR-F-2.54_1X4",
+          "H3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "RESET",
+          1,
+          "KEY-SMD_2P-L6.2-W3.6-LS8.0",
+          "KEY1",
+          {
+            "Manufacturer Part": "K2-1107ST-A4SW-06",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C118141"
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          14,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12,LED13,LED14",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "LED-0603_R",
+          2,
+          "LED0603_RED",
+          "LED15,LED16",
+          {
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72044"
+          }
+        ],
+        [
+          "HDR-IDC-2.54-2X5P",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P1",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 52-A7",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P2",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS A8-A15",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P3",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 22-31",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P4",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 42-51",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P5",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 32-41",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P6",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "1k",
+          1,
+          "R_AXIAL-0.3",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1K",
+          1,
+          "R_AXIAL-0.3",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "ARDUINO MEGA 2560 R3 WITH 3D MODEL",
+          1,
+          "TWIX_MEGA_PCB____ARDUINO-MEGA2560-FOOTPRINT_",
+          "U43",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "Ricardo",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "IRL540N",
+          14,
+          "IRL540N_TO220",
+          "VT1,VT2,VT3,VT4,VT5,VT6,VT7,VT8,VT9,VT10,VT11,VT12,VT13,VT14",
+          {
+            "Manufacturer Part": "IRL540N",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1720681001,
+      "createTime": 1720681001,
+      "histories": [],
+      "created_at": "2024-07-11 01:56:41",
+      "updated_at": "2024-07-11 01:56:41"
+    },
+    {
+      "uuid": "a2b68a7a9a5754f5ac758dc01c2d0479",
+      "puuid": "6d900414d38af7af2e5b57100d0c89f0",
+      "title": "PCB_Pinball30_8",
+      "filename": "PCB_Pinball30_8.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "c2803222ad4b48fb94db0de548a6280a": 14,
+        "97467e7cb6374f7e9dd7fc644a47cfb1": 56,
+        "55c20c9a07c945aa87f85edfa956ec8b": 1,
+        "10740f144756421793e1ecc7520b3129": 20,
+        "557c810ae62747dbbd820dbc8a36872e": 2,
+        "a417a6f613af4155b70f8a6e50603e31": 2,
+        "21473b495b6340c992965357d5701779": 3,
+        "daacbe2eec304950b61eef2efe596556": 1,
+        "06b5cd08f3384a54acbf965c7106184b": 14,
+        "1efb3a885b5b4aecb6d41221a8f4d86b": 2,
+        "7a408c55b5434d9cb56749fdd2cd40fb": 6,
+        "3eb1249f3ebb4284ae221b0379016582": 3,
+        "82134c34f1d14b93864a9ec3ec356a7c": 1,
+        "92c7acfaf1424d54a002a70593a66a44": 14
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "2",
+          14,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-RD",
+          "1,2,5,6,9,10,13,14,17,18,21,22,25,26",
+          {
+            "Manufacturer Part": "1N4007",
+            "Manufacturer": "SEMTECH",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106903"
+          }
+        ],
+        [
+          "1",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "3,4,7,8,11,12,15,16,19,20,23,24,27,28",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "10R",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U1,U2,U7,U8,U13,U14,U19,U20,U25,U27,U31,U33,U37,U38",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "1.5K",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U3,U4,U9,U10,U15,U16,U21,U22,U26,U28,U32,U34,U39,U40",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "22K",
+          14,
+          "RES-TH_BD1.8-L3.2-P7.20-D0.4",
+          "U5,U6,U11,U12,U17,U18,U23,U24,U29,U30,U35,U36,U41,U42",
+          {
+            "Manufacturer Part": "CF1/8W4R7JT52",
+            "Manufacturer": "Longkingdom(龙建达)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C421303"
+          }
+        ],
+        [
+          "DFPLAYER MINI",
+          1,
+          "DFPLAYER",
+          "AM1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "470uF",
+          20,
+          "CAP-TH_BD10.0-P5.00-D1.0-FD",
+          "C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,C16,C17,C18,C19,C20",
+          {
+            "Manufacturer Part": "ERS1HM471G20OT",
+            "Manufacturer": "AISHI(艾华集团)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C106666"
+          }
+        ],
+        [
+          "26481245",
+          2,
+          "CONN-TH_24P-P3.96_26481245",
+          "CN1,CN2",
+          {
+            "Manufacturer Part": "26481245",
+            "Manufacturer": "MOLEX",
+            "Supplier": "LCSC",
+            "Supplier Part": "C587089"
+          }
+        ],
+        [
+          "Fuse Holder 5x20mm",
+          2,
+          "FUSE-TH_BD6.9-L33.5-P38.00-D0.8",
+          "F1,F2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "EXTRA1",
+          1,
+          "HDR-F-2.54_1X4",
+          "H1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "1602A",
+          1,
+          "HDR-F-2.54_1X4",
+          "H2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "T-DISPLAY",
+          1,
+          "HDR-F-2.54_1X4",
+          "H3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C225501"
+          }
+        ],
+        [
+          "RESET",
+          1,
+          "KEY-SMD_2P-L6.2-W3.6-LS8.0",
+          "KEY1",
+          {
+            "Manufacturer Part": "K2-1107ST-A4SW-06",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C118141"
+          }
+        ],
+        [
+          "DY-334UWC-26K",
+          14,
+          "LED-TH_BD5.0-P2.54-FD",
+          "LED1,LED2,LED3,LED4,LED5,LED6,LED7,LED8,LED9,LED10,LED11,LED12,LED13,LED14",
+          {
+            "Manufacturer Part": "DY-334UWC-26K",
+            "Manufacturer": "TONYU(东裕)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7433012"
+          }
+        ],
+        [
+          "LED-0603_R",
+          2,
+          "LED0603_RED",
+          "LED15,LED16",
+          {
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72044"
+          }
+        ],
+        [
+          "HDR-IDC-2.54-2X5P",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P1",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 52-A7",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P2",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS A8-A15",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P3",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 22-31",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P4",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 42-51",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P5",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "PINS 32-41",
+          1,
+          "IDC-TH_10P-P2.54_C5665",
+          "P6",
+          {
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "Manufacturer": "BOOMELE",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5665"
+          }
+        ],
+        [
+          "1k",
+          1,
+          "R_AXIAL-0.3",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1K",
+          1,
+          "R_AXIAL-0.3",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "ARDUINO MEGA 2560 R3 WITH 3D MODEL",
+          1,
+          "TWIX_MEGA_PCB____ARDUINO-MEGA2560-FOOTPRINT_",
+          "U43",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "Ricardo",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "IRL540N",
+          14,
+          "IRL540N_TO220",
+          "VT1,VT2,VT3,VT4,VT5,VT6,VT7,VT8,VT9,VT10,VT11,VT12,VT13,VT14",
+          {
+            "Manufacturer Part": "IRL540N",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1720683386,
+      "createTime": 1720682364,
+      "histories": [],
+      "created_at": "2024-07-11 02:19:24",
+      "updated_at": "2024-07-11 02:36:26"
+    }
+  ],
+  "sort": [
+    "83c965eb6496acdbd3885fbd5bcb38e5",
+    "bde109cf6358d8f84115bbbe22ec81ff"
+  ],
+  "title": "Pinball30",
+  "foldername": "Pinball30",
+  "schfilename": "Pinball30.json",
+  "schfilemtime": 1720684180000
+}

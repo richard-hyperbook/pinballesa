@@ -1,0 +1,301 @@
+{
+  "uuid": "36ce8bb4788cd22f16237decb68ef109",
+  "path": "Offline/Pinball20",
+  "name": "Pinball20",
+  "content": "",
+  "created_at": "2024-05-01 11:25:04",
+  "updated_at": "2024-05-02 08:52:19",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "195d9b6abb4c9703885cf28b8854be42",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "b740d80a15846c8bf3f3b498fd8c7b85",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "0be0144fa41149c8a83154cf200fb3d1": 2,
+        "5868f5dfe0f642a197193bb92053f4e7": 1,
+        "7566e7942e754b10b6cb65e90ec0ae1d": 10,
+        "a1a68e8402b9461199345d2cae776c3f": 22,
+        "b8aec8b970ce4f0a9bbd5a2447fae6c6": 1,
+        "8a838e64b3ab4817aa5fcd6d485add45": 2,
+        "75b0ff9dfe2a4f8e9d1154bf8d84c72a": 9,
+        "427648b0c70c367fdee72686faf1550d": 5,
+        "5cbe824183374fac8e4c1ae848199ce3": 2,
+        "eaa76950fd7343a1953943ee7b9978d3": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "DFPLAYER MINI",
+          1,
+          "DFPLAYER",
+          "AM1",
+          {
+            "description": "",
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "Dikij",
+            "spiceSymbolName": "DFPLAYER MINI",
+            "Manufacturer Part": "",
+            "puuid": "55c20c9a07c945aa87f85edfa956ec8b",
+            "uuid": "5868f5dfe0f642a197193bb92053f4e7"
+          }
+        ],
+        [
+          "26481245",
+          2,
+          "CONN-TH_24P-P3.96_26481245",
+          "CN1,CN2",
+          {
+            "Contributor": "LCSC",
+            "Supplier": "LCSC",
+            "Supplier Part": "C587089",
+            "Manufacturer": "MOLEX",
+            "Manufacturer Part": "26481245",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "26481245",
+            "puuid": "557c810ae62747dbbd820dbc8a36872e",
+            "uuid": "0be0144fa41149c8a83154cf200fb3d1"
+          }
+        ],
+        [
+          "1N4148W-TP",
+          9,
+          "SOD-123_L2.8-W1.8-LS3.7-RD",
+          "D1,D2,D3,D4,D5,D6,D7,D8,D9",
+          {
+            "Supplier": "LCSC",
+            "Manufacturer": "MCC(美微科)",
+            "Manufacturer Part": "1N4148W-TP",
+            "Supplier Part": "C77978",
+            "JLCPCB Part Class": "Extended Part",
+            "spiceSymbolName": "1N4148W-TP",
+            "Contributor": "rnd10",
+            "puuid": "de3d513fffac495083f58aeedd18f800",
+            "uuid": "75b0ff9dfe2a4f8e9d1154bf8d84c72a"
+          }
+        ],
+        [
+          "Fuse Holder 5x20mm",
+          2,
+          "FUSE HOLDER 5X20MM",
+          "F1,F2",
+          {
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Supplier Part": "",
+            "Supplier": "",
+            "link": "",
+            "Contributor": "hs3uka",
+            "spiceSymbolName": "Fuse Holder 5x20mm",
+            "puuid": "52ebd3c4c2884eb490c3255e121e0adb",
+            "uuid": "8a838e64b3ab4817aa5fcd6d485add45"
+          }
+        ],
+        [
+          "T-DISPLAY",
+          1,
+          "HDR-F-2.54_1X4",
+          "H1",
+          {
+            "Supplier Part": "C225501",
+            "Supplier": "LCSC",
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "HDR-F-2.54_1x4",
+            "puuid": "21473b495b6340c992965357d5701779",
+            "uuid": "eaa76950fd7343a1953943ee7b9978d3"
+          }
+        ],
+        [
+          "1602A",
+          1,
+          "HDR-F-2.54_1X4",
+          "H2",
+          {
+            "Supplier Part": "C225501",
+            "Supplier": "LCSC",
+            "Manufacturer": "",
+            "Manufacturer Part": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "HDR-F-2.54_1x4",
+            "puuid": "21473b495b6340c992965357d5701779",
+            "uuid": "eaa76950fd7343a1953943ee7b9978d3"
+          }
+        ],
+        [
+          "LED-0603_R",
+          2,
+          "LED0603_RED",
+          "LED1,LED2",
+          {
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Supplier Part": "C72044",
+            "Supplier": "LCSC",
+            "link": "",
+            "Contributor": "LCEDA_01",
+            "spiceSymbolName": "LED-0603_R",
+            "puuid": "1efb3a885b5b4aecb6d41221a8f4d86b",
+            "uuid": "5cbe824183374fac8e4c1ae848199ce3"
+          }
+        ],
+        [
+          "HDR-IDC-2.54-2X5P",
+          5,
+          "IDC-TH_10P-P2.54_C5665",
+          "P1,P2,P3,P4,P5",
+          {
+            "Supplier": "LCSC",
+            "Manufacturer": "BOOMELE",
+            "Manufacturer Part": "IDC Box 2.54mm 2X5P",
+            "image": "//image.lceda.cn/szlcsc/C5665.jpg",
+            "Supplier Part": "C5665",
+            "spiceSymbolName": "HDR-IDC-2.54-2X5P",
+            "puuid": "7a408c55b5434d9cb56749fdd2cd40fb",
+            "uuid": "427648b0c70c367fdee72686faf1550d"
+          }
+        ],
+        [
+          "1k",
+          10,
+          "R_AXIAL-0.3",
+          "R1,R2,R3,R4,R5,R6,R7,R8,R9,R10",
+          {
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "R_AXIAL-0.3_US",
+            "Manufacturer Part": "",
+            "puuid": "3eb1249f3ebb4284ae221b0379016582",
+            "uuid": "a1a68e8402b9461199345d2cae776c3f"
+          }
+        ],
+        [
+          "22k",
+          10,
+          "R_AXIAL-0.3",
+          "R11,R12,R13,R14,R15,R16,R17,R18,R19,R20",
+          {
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "R_AXIAL-0.3_US",
+            "Manufacturer Part": "",
+            "Package Display": "No",
+            "Manufacturer": "",
+            "puuid": "3eb1249f3ebb4284ae221b0379016582",
+            "uuid": "a1a68e8402b9461199345d2cae776c3f"
+          }
+        ],
+        [
+          "150R",
+          1,
+          "R_AXIAL-0.3",
+          "R21",
+          {
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "R_AXIAL-0.3_US",
+            "Manufacturer Part": "",
+            "puuid": "3eb1249f3ebb4284ae221b0379016582",
+            "uuid": "a1a68e8402b9461199345d2cae776c3f"
+          }
+        ],
+        [
+          "1K",
+          1,
+          "R_AXIAL-0.3",
+          "R22",
+          {
+            "Supplier Part": "",
+            "Supplier": "",
+            "Contributor": "LCEDA_Lib",
+            "spiceSymbolName": "R_AXIAL-0.3_US",
+            "Manufacturer Part": "",
+            "Package Display": "No",
+            "Manufacturer": "",
+            "puuid": "3eb1249f3ebb4284ae221b0379016582",
+            "uuid": "a1a68e8402b9461199345d2cae776c3f"
+          }
+        ],
+        [
+          "ARDUINO MEGA 2560 R3 WITH 3D MODEL",
+          1,
+          "TWIX_MEGA_PCB____ARDUINO-MEGA2560-FOOTPRINT_",
+          "U1",
+          {
+            "Manufacturer": "Ricardo",
+            "Manufacturer Part": "",
+            "Supplier Part": "",
+            "Supplier": "",
+            "link": "",
+            "Contributor": "Денис Клоноз",
+            "spiceSymbolName": "ARDUINO MEGA 2560 R3 WITH 3D MODEL",
+            "puuid": "82134c34f1d14b93864a9ec3ec356a7c",
+            "uuid": "b8aec8b970ce4f0a9bbd5a2447fae6c6"
+          }
+        ],
+        [
+          "IRL540N",
+          10,
+          "IRL540N_TO220",
+          "VT1,VT2,VT3,VT4,VT5,VT6,VT7,VT8,VT9,VT10",
+          {
+            "Manufacturer Part": "IRL540N",
+            "Contributor": "karli",
+            "Supplier": "",
+            "spiceSymbolName": "IRL540N",
+            "puuid": "92c7acfaf1424d54a002a70593a66a44",
+            "uuid": "7566e7942e754b10b6cb65e90ec0ae1d"
+          }
+        ]
+      ],
+      "updateTime": 1714636339,
+      "createTime": 1714559110,
+      "histories": [],
+      "created_at": "2024-05-01 11:25:10",
+      "updated_at": "2024-05-02 08:52:19"
+    },
+    {
+      "uuid": "b8e08cd371749d077084a25841279f66",
+      "puuid": "36ce8bb4788cd22f16237decb68ef109",
+      "title": "PCB_Pinball20_9",
+      "filename": "PCB_Pinball20_9.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "55c20c9a07c945aa87f85edfa956ec8b": 1,
+        "557c810ae62747dbbd820dbc8a36872e": 2,
+        "52ebd3c4c2884eb490c3255e121e0adb": 2,
+        "3eb1249f3ebb4284ae221b0379016582": 20,
+        "82134c34f1d14b93864a9ec3ec356a7c": 1,
+        "92c7acfaf1424d54a002a70593a66a44": 10
+      },
+      "BOM": [],
+      "updateTime": 1714590890,
+      "createTime": 1714590890,
+      "histories": [],
+      "created_at": "2024-05-01 20:14:50",
+      "updated_at": "2024-05-01 20:14:50"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball20",
+  "foldername": "Pinball20",
+  "schfilename": "Pinball20.json",
+  "schfilemtime": 1714636346000
+}

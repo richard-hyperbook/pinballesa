@@ -1,0 +1,129 @@
+{
+  "uuid": "71df8e0cdf71fc4e976005b86c96825e",
+  "path": "Offline/shooterControl1",
+  "name": "shooterControl1",
+  "content": "",
+  "created_at": "2025-06-02 08:51:01",
+  "updated_at": "2025-06-02 18:00:44",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "3ce8a0dd07431c25b8ad06242e1788fd",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "bbee93433110cb4e98c2db7db97fa97c",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "fb4a4e69d2964794957d89b6384edac1": 2,
+        "b0248eb51e084227889f2cb84eab79c4": 6,
+        "e545f26e87c74952857381bd0bff848e": 1,
+        "5cbe824183374fac8e4c1ae848199ce3": 2,
+        "8c34a8a720a446df8273672d11cf6dae": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "100uF",
+          1,
+          "CASE-A_3216",
+          "C1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "LED-0603_R",
+          2,
+          "LED0603_RED",
+          "LED1,LED2",
+          {
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72044"
+          }
+        ],
+        [
+          "IRL540NPBF-VB",
+          2,
+          "TO-220AB-3_L10.4-W4.6-P2.54-L",
+          "Q1,Q2",
+          {
+            "Manufacturer Part": "IRL540NPBF-VB",
+            "Manufacturer": "VBsemi(微碧半导体)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5240567"
+          }
+        ],
+        [
+          "1k",
+          1,
+          "R0603",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10k",
+          2,
+          "R0603",
+          "R2,R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "2k",
+          3,
+          "R0603",
+          "R3,R5,R6",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "JQX-13F(D)/2Z DC12V",
+          1,
+          "RELAY-TH_JQX-13F-2Z",
+          "U1",
+          {
+            "Manufacturer Part": "JQX-13F(D)/2Z DC12V",
+            "Manufacturer": "CHINT(正泰)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C4353713"
+          }
+        ]
+      ],
+      "updateTime": 1748883644,
+      "createTime": 1748850667,
+      "histories": [],
+      "created_at": "2025-06-02 08:51:07",
+      "updated_at": "2025-06-02 18:00:44"
+    }
+  ],
+  "sort": [],
+  "title": "shooterControl1",
+  "foldername": "shooterControl1",
+  "schfilename": "shooterControl1.json",
+  "schfilemtime": 1748883646000
+}

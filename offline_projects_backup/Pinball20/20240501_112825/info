@@ -1,0 +1,58 @@
+{
+  "uuid": "36ce8bb4788cd22f16237decb68ef109",
+  "path": "Offline/Pinball20",
+  "name": "Pinball20",
+  "content": "",
+  "created_at": "2024-05-01 11:25:04",
+  "updated_at": "2024-05-01 11:28:25",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "195d9b6abb4c9703885cf28b8854be42",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "a403a123723f685e650b9611026c5bae",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "5a7405edc457461c94e5f1e0fb96f8ac": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "ESP32-DEVKITC-32D",
+          1,
+          "COMM-SMD_ESP32-DEVKITC-32D",
+          "U1",
+          {
+            "Supplier": "LCSC",
+            "Supplier Part": "C571181",
+            "Manufacturer": "ESPRESSIF(乐鑫)",
+            "Manufacturer Part": "ESP32-DevKitC-32D",
+            "JLCPCB Part Class": "Extended Part",
+            "Contributor": "lcsc",
+            "spiceSymbolName": "ESP32-DEVKITC-32D",
+            "puuid": "b635e3ca514941a2a7b43b2ea88c6320",
+            "uuid": "5a7405edc457461c94e5f1e0fb96f8ac"
+          }
+        ]
+      ],
+      "updateTime": 1714559305,
+      "createTime": 1714559110,
+      "histories": [],
+      "created_at": "2024-05-01 11:25:10",
+      "updated_at": "2024-05-01 11:28:25"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball20",
+  "foldername": "Pinball20",
+  "schfilename": "Pinball20.json",
+  "schfilemtime": 1714559306000
+}

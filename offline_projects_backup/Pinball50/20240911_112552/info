@@ -1,0 +1,66 @@
+{
+  "uuid": "8860979797c92d2239b04d368a82c463",
+  "path": "Offline/Pinball50",
+  "name": "Pinball50",
+  "content": "",
+  "created_at": "2024-09-11 11:06:43",
+  "updated_at": "2024-09-11 11:25:47",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "f8ee5350130762ec7f4a9dbf2c56a2f1",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "3c8a9d587fe05679993a4606749cca89",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "b3dbc7903a934fc5b944384fc78c6e70": 1,
+        "7e3a00254917426baae8e932388df2a9": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "RASPBERRYPI-B+-GPIO",
+          1,
+          "2X20-SHROUDED",
+          "JP1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PCF8575 I2C Module",
+          1,
+          "PCF8575 MODULE",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1726050347,
+      "createTime": 1726049205,
+      "histories": [],
+      "created_at": "2024-09-11 11:06:45",
+      "updated_at": "2024-09-11 11:25:47"
+    }
+  ],
+  "sort": [],
+  "title": "Pinball50",
+  "foldername": "Pinball50",
+  "schfilename": "Pinball50.json",
+  "schfilemtime": 1726050354000
+}
